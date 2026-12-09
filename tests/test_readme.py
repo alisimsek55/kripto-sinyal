@@ -37,9 +37,21 @@ def test_readme_doge_btc_iddiasi_kayitli_sonucla_ayni():
 def test_readme_komutlari_cli_tarafindan_taninir(capsys):
     metin = (KOK / "README.md").read_text(encoding="utf-8")
     komutlar = set(re.findall(r"python -m kripto_sinyal ([a-z-]+)", metin))
-    assert len(komutlar) == 8
+    assert len(komutlar) == 9
     for komut in komutlar:
         with pytest.raises(SystemExit) as sonuc:
             main([komut, "--help"])
         assert sonuc.value.code == 0
         capsys.readouterr()
+
+
+def test_readme_teknik_tablosu_kayitli_sonucla_ayni():
+    metin = (KOK / "README.md").read_text(encoding="utf-8")
+    sonuc = json.loads((KOK / "sonuc/teknik.json").read_text(encoding="utf-8"))
+    ad = {"destek": "Destek/direnç", "hacim": "Hacim", "yapi": "BOS/CHoCH", "fvg": "FVG"}
+    for aile, t in sonuc["ozet"].items():
+        satir = (f"| {ad[aile]} | x{t['doge_egitim_ici']:.3f} | x{t['doge_zincir']:.3f} | "
+                 f"x{t['doge_en_iyi_yil_haric']:.3f} | {t['gecen']}/{t['toplam']} | "
+                 f"x{t['geometrik_ortalama']:.3f} |")
+        assert satir in metin
+        assert t["gecen"] == sum(o > 1 + 1e-9 for o in t["coinler"].values())

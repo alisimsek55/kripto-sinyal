@@ -1,0 +1,6095 @@
+{
+ "tarih": "2026-12-09",
+ "ayarlar": {
+  "komisyon": 0.001,
+  "kayma": 0.0005,
+  "satis_arasi": 7
+ },
+ "ozet": {
+  "destek": {
+   "doge_egitim_ici": 6.4945411198997745,
+   "doge_zincir": 1.6601327637537868,
+   "doge_en_iyi_yil_haric": 1.1045072060316905,
+   "gecen": 4,
+   "kapali_kalan": 0,
+   "toplam": 11,
+   "geometrik_ortalama": 0.8055982735504678,
+   "coinler": {
+    "DOGE": 1.6601327637537868,
+    "BTC": 0.5637081155101193,
+    "ETH": 0.5255806316439758,
+    "SOL": 0.7333752253372375,
+    "XRP": 1.5900543659942152,
+    "ADA": 0.5904858007098063,
+    "BNB": 0.3972665544060493,
+    "LTC": 0.9514931845076336,
+    "LINK": 1.1800015658795275,
+    "TRX": 0.41374026481876086,
+    "SHIB": 1.4839580034238427
+   }
+  },
+  "hacim": {
+   "doge_egitim_ici": 1.3154153918060965,
+   "doge_zincir": 1.0,
+   "doge_en_iyi_yil_haric": 1.0,
+   "gecen": 2,
+   "kapali_kalan": 1,
+   "toplam": 11,
+   "geometrik_ortalama": 0.7644599219965458,
+   "coinler": {
+    "DOGE": 1.0,
+    "BTC": 0.6999346523734696,
+    "ETH": 0.5121117098047854,
+    "SOL": 0.6134486222129424,
+    "XRP": 0.7707690763638003,
+    "ADA": 0.4277060095204645,
+    "BNB": 0.34294110354297896,
+    "LTC": 1.9657295921285918,
+    "LINK": 0.9805699676980748,
+    "TRX": 0.6888979527999449,
+    "SHIB": 1.578538248614037
+   }
+  },
+  "yapi": {
+   "doge_egitim_ici": 3.886651403655816,
+   "doge_zincir": 1.8952527533855639,
+   "doge_en_iyi_yil_haric": 1.3073338457879673,
+   "gecen": 5,
+   "kapali_kalan": 1,
+   "toplam": 11,
+   "geometrik_ortalama": 1.0144938785583584,
+   "coinler": {
+    "DOGE": 1.8952527533855639,
+    "BTC": 0.9249000022930375,
+    "ETH": 0.5732598390468242,
+    "SOL": 0.5904336538140064,
+    "XRP": 1.2857357373596279,
+    "ADA": 2.0390809874270324,
+    "BNB": 0.6378355306057656,
+    "LTC": 1.01990849191104,
+    "LINK": 1.0,
+    "TRX": 0.8041084335798498,
+    "SHIB": 1.4397546109439858
+   }
+  },
+  "fvg": {
+   "doge_egitim_ici": 3.6941606726217078,
+   "doge_zincir": 1.5221576462240325,
+   "doge_en_iyi_yil_haric": 0.6066742347136658,
+   "gecen": 6,
+   "kapali_kalan": 0,
+   "toplam": 11,
+   "geometrik_ortalama": 1.0127580803926766,
+   "coinler": {
+    "DOGE": 1.5221576462240325,
+    "BTC": 0.6040054339524515,
+    "ETH": 0.6925017744303331,
+    "SOL": 1.0360402550695997,
+    "XRP": 0.597935601753474,
+    "ADA": 2.428302157537797,
+    "BNB": 0.5439519691113168,
+    "LTC": 1.0454349463998152,
+    "LINK": 1.4909615732024943,
+    "TRX": 0.8069600458592964,
+    "SHIB": 1.7544124404935857
+   }
+  }
+ },
+ "atlanan": [],
+ "coinler": {
+  "DOGE": {
+   "veri_bas": "2019-07-05",
+   "veri_son": "2026-11-18",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 3,
+      "N": 365,
+      "z": 0.1,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 3 gün, son 365 gün; dirence %10 yakın -> %50 sat; desteğe %10 yakın -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 6.4945411198997745,
+     "kat_secimleri": [
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 2,
+     "ileri_yuruyus": {
+      "baslangic": "2021-01-01",
+      "bitis": "2026-11-18",
+      "yillar": [
+       {
+        "yil": 2021,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0017292033063263,
+        "birikimli": 1.0017292033063263,
+        "islem": 2,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0754575828009805,
+        "birikimli": 1.0773172676089737,
+        "islem": 24,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.503052904216321,
+        "birikimli": 1.6192648478420595,
+        "islem": 19,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0252385617869682,
+        "birikimli": 1.6601327637537868,
+        "islem": 12,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.6601327637537868,
+      "en_iyi_yil_haric": 1.1045072060316905,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.9225224435991772,
+      "taban_max_dusus": 0.9225224435991772,
+      "islem_sayisi": 57,
+      "onde_gun_orani": 0.6070763500931099,
+      "coin_oran": 1.6601327637537866
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": {
+      "K": 50,
+      "kat": 1.5,
+      "r": 0.15,
+      "s": 0.2,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "hacim 50 gün ort. x1.5 ve +%15 -> %20 sat; x1.5 ve -%15 -> geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 1.3154153918060965,
+     "kat_secimleri": [
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": null
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "K": 50,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 5,
+     "ileri_yuruyus": {
+      "baslangic": "2021-01-01",
+      "bitis": "2026-11-18",
+      "yillar": [
+       {
+        "yil": 2021,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.0,
+      "en_iyi_yil_haric": 1.0,
+      "en_iyi_yil": 2021,
+      "max_dusus": 0.9225224435991772,
+      "taban_max_dusus": 0.9225224435991772,
+      "islem_sayisi": 0,
+      "onde_gun_orani": 0.0,
+      "coin_oran": 1.0
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 5,
+      "alim": 1,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 0
+     },
+     "metin": "swing 5 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH/BOS -> geri al (nakit %50); bekleme yok",
+     "egitim_ici_oran": 3.886651403655816,
+     "kat_secimleri": [
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 180
+       }
+      }
+     ],
+     "kapali_yil": 1,
+     "ileri_yuruyus": {
+      "baslangic": "2021-01-01",
+      "bitis": "2026-11-18",
+      "yillar": [
+       {
+        "yil": 2021,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.1359283721589521,
+        "birikimli": 1.1359283721589521,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.881107976742773,
+        "birikimli": 1.000875549717686,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9554738125566382,
+        "birikimli": 0.9563103773834786,
+        "islem": 16,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.3670601895640928,
+        "birikimli": 1.3073338457879673,
+        "islem": 8,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.4497083200987895,
+        "birikimli": 1.8952527533855639,
+        "islem": 9,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.8952527533855639,
+      "en_iyi_yil_haric": 1.3073338457879673,
+      "en_iyi_yil": 2026,
+      "max_dusus": 0.9017223263009386,
+      "taban_max_dusus": 0.9225224435991772,
+      "islem_sayisi": 50,
+      "onde_gun_orani": 0.6159217877094972,
+      "coin_oran": 0.5488758826640543
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": {
+      "en_az": 0.05,
+      "yas": 30,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "FVG en az %5, en çok 30 gün; düşüş FVG'sine çıkınca %50 sat; yükseliş FVG'sine inince geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 3.6941606726217078,
+     "kat_secimleri": [
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 1,
+     "ileri_yuruyus": {
+      "baslangic": "2021-01-01",
+      "bitis": "2026-11-18",
+      "yillar": [
+       {
+        "yil": 2021,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0733475616706307,
+        "birikimli": 1.0733475616706307,
+        "islem": 8,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.8219439332410061,
+        "birikimli": 0.8822315165742016,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8036113538173066,
+        "birikimli": 0.7089712634144898,
+        "islem": 14,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 2.509019765677787,
+        "birikimli": 1.7788229132045077,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 0.8557106134201415,
+        "birikimli": 1.5221576462240325,
+        "islem": 1,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.5221576462240325,
+      "en_iyi_yil_haric": 0.6066742347136658,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.8950277633174462,
+      "taban_max_dusus": 0.9225224435991772,
+      "islem_sayisi": 41,
+      "onde_gun_orani": 0.5135009310986964,
+      "coin_oran": 1.5221576462240327
+     }
+    }
+   }
+  },
+  "BTC": {
+   "veri_bas": "2017-08-17",
+   "veri_son": "2026-11-18",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 0.9678830466306355,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.02,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "k": 10,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": null
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 6,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-18",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 0.8206049118134585,
+        "birikimli": 0.8206049118134585,
+        "islem": 66,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.5836597661504699,
+        "birikimli": 0.4789540709309702,
+        "islem": 26,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.9726372427738945,
+        "birikimli": 0.46584856696563115,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0789164696636573,
+        "birikimli": 0.5026116912684326,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0635590620416469,
+        "birikimli": 0.53455721893662,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0238246222668788,
+        "birikimli": 0.5472928427578182,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0136079289274154,
+        "birikimli": 0.5547403648645497,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0161656717512513,
+        "birikimli": 0.5637081155101193,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.5637081155101193,
+      "en_iyi_yil_haric": 0.5224761428341624,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.7323394912206791,
+      "taban_max_dusus": 0.7505277532620137,
+      "islem_sayisi": 95,
+      "onde_gun_orani": 0.027092740534907955,
+      "coin_oran": 0.5637081155101195
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 0.9857224103625672,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 50,
+        "kat": 1.5,
+        "r": 0.07,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 5,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-18",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 0.9482286133650774,
+        "birikimli": 0.9482286133650774,
+        "islem": 24,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.7637614691227966,
+        "birikimli": 0.7242204788079838,
+        "islem": 15,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.9931561613038834,
+        "birikimli": 0.7192640306705976,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0268631992044122,
+        "birikimli": 0.7385857636070703,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.9366212903076888,
+        "birikimli": 0.6917751509125438,
+        "islem": 4,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9954749556691482,
+        "birikimli": 0.6886448376876829,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0074379835733716,
+        "birikimli": 0.6937669666782911,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.008890140337337,
+        "birikimli": 0.6999346523734696,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.6999346523734696,
+      "en_iyi_yil_haric": 0.681624049742713,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.7443499514982537,
+      "taban_max_dusus": 0.7505277532620137,
+      "islem_sayisi": 49,
+      "onde_gun_orani": 0.0024313997915943034,
+      "coin_oran": 0.6999346523734697
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 5,
+      "alim": 1,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 5 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH/BOS -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.423271908852626,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "k": 3,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "k": 10,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-18",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 0.8770639804732755,
+        "birikimli": 0.8770639804732755,
+        "islem": 16,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.8314256278789357,
+        "birikimli": 0.7292134706549916,
+        "islem": 10,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 1.0731437334403278,
+        "birikimli": 0.7825508663736767,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.4180549984189943,
+        "birikimli": 1.1097001675783067,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.7653991368144782,
+        "birikimli": 0.8493635503873178,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8584336060740628,
+        "birikimli": 0.7291222154268542,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0122485855910883,
+        "birikimli": 0.738052931288874,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.2531621555622974,
+        "birikimli": 0.9249000022930375,
+        "islem": 8,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.9249000022930375,
+      "en_iyi_yil_haric": 0.6522314038060717,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.5839633004042497,
+      "taban_max_dusus": 0.7505277532620137,
+      "islem_sayisi": 86,
+      "onde_gun_orani": 0.09829802014588399,
+      "coin_oran": 0.40409265640301223
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 1.032937465661301,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "en_az": 0.05,
+        "yas": 90,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 5,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-18",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 0.9808969500636188,
+        "birikimli": 0.9808969500636188,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.6434290279873218,
+        "birikimli": 0.6311375711351628,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.9683949387840045,
+        "birikimli": 0.6111904295637213,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0437832923696515,
+        "birikimli": 0.6379503588348426,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.905811464063073,
+        "birikimli": 0.5778627485357516,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0194571807202923,
+        "birikimli": 0.5891063284655366,
+        "islem": 2,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.011474405791318,
+        "birikimli": 0.5958659735325836,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0136598845737292,
+        "birikimli": 0.6040054339524515,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.6040054339524515,
+      "en_iyi_yil_haric": 0.5786693831640155,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.7404516559267635,
+      "taban_max_dusus": 0.7505277532620137,
+      "islem_sayisi": 26,
+      "onde_gun_orani": 0.009725599166377214,
+      "coin_oran": 0.6040054339524517
+     }
+    }
+   }
+  },
+  "ETH": {
+   "veri_bas": "2017-08-17",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 3,
+      "N": 365,
+      "z": 0.1,
+      "s": 0.2,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 3 gün, son 365 gün; dirence %10 yakın -> %20 sat; desteğe %10 yakın -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.3847082773282127,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "k": 5,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "k": 5,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 10,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 4,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.2258925151695332,
+        "birikimli": 1.2258925151695332,
+        "islem": 34,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.7242828997943503,
+        "birikimli": 0.8878929857231791,
+        "islem": 42,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.48581359228502663,
+        "birikimli": 0.4313504809588555,
+        "islem": 17,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.1972370957024292,
+        "birikimli": 0.5164287970530261,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.9539473263641243,
+        "birikimli": 0.49264587020617523,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0213304327752202,
+        "birikimli": 0.5031542198225979,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0209475209866161,
+        "birikimli": 0.5136940534018363,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0231394118024593,
+        "birikimli": 0.5255806316439758,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.5255806316439758,
+      "en_iyi_yil_haric": 0.4287330456302618,
+      "en_iyi_yil": 2019,
+      "max_dusus": 0.7166068337069799,
+      "taban_max_dusus": 0.7902780395180187,
+      "islem_sayisi": 103,
+      "onde_gun_orani": 0.20952050034746353,
+      "coin_oran": 0.5255806316439758
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 1.3711692353221137,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "K": 50,
+        "kat": 1.5,
+        "r": 0.07,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "K": 50,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 4,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.0759287813395402,
+        "birikimli": 1.0759287813395402,
+        "islem": 15,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.5133127094289301,
+        "birikimli": 0.5522879179019663,
+        "islem": 30,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.8279034596101775,
+        "birikimli": 0.4572410779319396,
+        "islem": 2,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.041371034072234,
+        "birikimli": 0.4761576141462868,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0249536958125407,
+        "birikimli": 0.4880395064085184,
+        "islem": 1,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.002067657140567,
+        "birikimli": 0.48904860477882267,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0221635698655414,
+        "birikimli": 0.49988766769848364,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0244535780660124,
+        "birikimli": 0.5121117098047854,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.5121117098047854,
+      "en_iyi_yil_haric": 0.4759717545311895,
+      "en_iyi_yil": 2019,
+      "max_dusus": 0.7870083340820737,
+      "taban_max_dusus": 0.7902780395180187,
+      "islem_sayisi": 51,
+      "onde_gun_orani": 0.056289089645587216,
+      "coin_oran": 0.5121117098047854
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 5,
+      "alim": 1,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 5 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH/BOS -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.9284637902376236,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "k": 3,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "k": 5,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 1,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.080544803688769,
+        "birikimli": 1.080544803688769,
+        "islem": 15,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.6226367016943263,
+        "birikimli": 0.6727868526017184,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.7039023245633841,
+        "birikimli": 0.4735762294820325,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.1379899505387776,
+        "birikimli": 0.5389249899645989,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.9027166504335129,
+        "birikimli": 0.4864965617757573,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0325887817906756,
+        "birikimli": 0.5023508920693813,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0159210234426204,
+        "birikimli": 0.5103488323984392,
+        "islem": 16,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.1232705997439594,
+        "birikimli": 0.5732598390468242,
+        "islem": 14,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.5732598390468242,
+      "en_iyi_yil_haric": 0.5037477165553319,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.7812173122730394,
+      "taban_max_dusus": 0.7902780395180187,
+      "islem_sayisi": 89,
+      "onde_gun_orani": 0.026059763724808897,
+      "coin_oran": 0.26490015535715566
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": {
+      "en_az": 0.05,
+      "yas": 30,
+      "s": 0.2,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "FVG en az %5, en çok 30 gün; düşüş FVG'sine çıkınca %20 sat; yükseliş FVG'sine inince geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 1.3017619843801016,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.2260714886209572,
+        "birikimli": 1.2260714886209572,
+        "islem": 4,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.5875811671602592,
+        "birikimli": 0.7204165163058185,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 1.0424247303733478,
+        "birikimli": 0.7509799927665993,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.2442484577135815,
+        "birikimli": 0.9344056977735978,
+        "islem": 10,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.7626370074951295,
+        "birikimli": 0.7126123651364551,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9619281262237129,
+        "birikimli": 0.6854818771195585,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 0.9503942055345945,
+        "birikimli": 0.6514780040134054,
+        "islem": 8,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.062970307768186,
+        "birikimli": 0.6925017744303331,
+        "islem": 7,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.6925017744303331,
+      "en_iyi_yil_haric": 0.5565622927938906,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.7257014051557924,
+      "taban_max_dusus": 0.7902780395180187,
+      "islem_sayisi": 56,
+      "onde_gun_orani": 0.07748436414176511,
+      "coin_oran": 0.6484548229004727
+     }
+    }
+   }
+  },
+  "SOL": {
+   "veri_bas": "2020-08-11",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 3,
+      "N": 90,
+      "z": 0.05,
+      "s": 0.2,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 3 gün, son 90 gün; dirence %5 yakın -> %20 sat; desteğe %5 yakın -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.4066315726481313,
+     "kat_secimleri": [
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 10,
+        "N": 365,
+        "z": 0.05,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 3,
+     "ileri_yuruyus": {
+      "baslangic": "2022-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.6997353535614234,
+        "birikimli": 0.6997353535614234,
+        "islem": 27,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0084309327534307,
+        "birikimli": 0.7056347752724977,
+        "islem": 1,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.007150110204609,
+        "birikimli": 0.7106801416799006,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.031934315209217,
+        "birikimli": 0.7333752253372375,
+        "islem": 40,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.7333752253372375,
+      "en_iyi_yil_haric": 0.7106801416799006,
+      "en_iyi_yil": 2026,
+      "max_dusus": 0.9415233534752362,
+      "taban_max_dusus": 0.9415233534752362,
+      "islem_sayisi": 68,
+      "onde_gun_orani": 0.0005611672278338945,
+      "coin_oran": 0.4856483425231924
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 0.9933595458900983,
+     "kat_secimleri": [
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 4,
+     "ileri_yuruyus": {
+      "baslangic": "2022-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.5944016588786388,
+        "birikimli": 0.5944016588786388,
+        "islem": 4,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.001682012648265,
+        "birikimli": 0.5954014499870224,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0116471761224848,
+        "birikimli": 0.6023361955386041,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0184488774817886,
+        "birikimli": 0.6134486222129424,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.6134486222129424,
+      "en_iyi_yil_haric": 0.6023361955386041,
+      "en_iyi_yil": 2026,
+      "max_dusus": 0.9415233534752362,
+      "taban_max_dusus": 0.9415233534752362,
+      "islem_sayisi": 7,
+      "onde_gun_orani": 0.030864197530864196,
+      "coin_oran": 0.6134486222129423
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 10,
+      "alim": 1,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 180
+     },
+     "metin": "swing 10 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH/BOS -> geri al (nakit %50); bekleme 180 gün",
+     "egitim_ici_oran": 1.7788712512899354,
+     "kat_secimleri": [
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 10,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 1,
+     "ileri_yuruyus": {
+      "baslangic": "2022-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.6118592576312347,
+        "birikimli": 0.6118592576312347,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9696753182368081,
+        "birikimli": 0.5933048203597047,
+        "islem": 10,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 0.9946413167891355,
+        "birikimli": 0.5901254877799181,
+        "islem": 8,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0005222042437916,
+        "birikimli": 0.5904336538140064,
+        "islem": 12,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.5904336538140064,
+      "en_iyi_yil_haric": 0.5901254877799181,
+      "en_iyi_yil": 2026,
+      "max_dusus": 0.9415233534752362,
+      "taban_max_dusus": 0.9415233534752362,
+      "islem_sayisi": 37,
+      "onde_gun_orani": 0.012906846240179574,
+      "coin_oran": 0.26142693489211255
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": {
+      "en_az": 0.05,
+      "yas": 90,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "FVG en az %5, en çok 90 gün; düşüş FVG'sine çıkınca %50 sat; yükseliş FVG'sine inince geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 3.2825070908782203,
+     "kat_secimleri": [
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.05,
+        "yas": 90,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "en_az": 0.05,
+        "yas": 90,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "en_az": 0.05,
+        "yas": 90,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 1,
+     "ileri_yuruyus": {
+      "baslangic": "2022-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.7119189382281436,
+        "birikimli": 0.7119189382281436,
+        "islem": 15,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9908136196676598,
+        "birikimli": 0.705378980095784,
+        "islem": 10,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.2335481961893073,
+        "birikimli": 0.8701189685270078,
+        "islem": 10,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.1906880467431644,
+        "birikimli": 1.0360402550695997,
+        "islem": 4,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.0360402550695997,
+      "en_iyi_yil_haric": 0.8398863200239346,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.9415233534752362,
+      "taban_max_dusus": 0.9415233534752362,
+      "islem_sayisi": 39,
+      "onde_gun_orani": 0.1610549943883277,
+      "coin_oran": 1.0360402550695997
+     }
+    }
+   }
+  },
+  "XRP": {
+   "veri_bas": "2018-05-04",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 10,
+      "N": 365,
+      "z": 0.02,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 10 gün, son 365 gün; dirence %2 yakın -> %50 sat; desteğe %2 yakın -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 6.214451182108854,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "k": 10,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 10,
+        "N": 180,
+        "z": 0.02,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 10,
+        "N": 365,
+        "z": 0.02,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 10,
+        "N": 365,
+        "z": 0.02,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 10,
+        "N": 365,
+        "z": 0.02,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 1.0221738793075201,
+        "birikimli": 1.0221738793075201,
+        "islem": 32,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.5931231438315194,
+        "birikimli": 0.6062749848373364,
+        "islem": 26,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.2431580624365506,
+        "birikimli": 0.7536956354541322,
+        "islem": 14,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.11932351725069,
+        "birikimli": 0.843629249613013,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8379293426842738,
+        "birikimli": 0.7069017025974591,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.9522857773227598,
+        "birikimli": 1.3800741399462628,
+        "islem": 24,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.1521514098192787,
+        "birikimli": 1.5900543659942152,
+        "islem": 11,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.5900543659942152,
+      "en_iyi_yil_haric": 0.814457793251311,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.774353868977133,
+      "taban_max_dusus": 0.8078537388429057,
+      "islem_sayisi": 127,
+      "onde_gun_orani": 0.25666534023079984,
+      "coin_oran": 1.5900543659942155
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": {
+      "K": 20,
+      "kat": 1.5,
+      "r": 0.07,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "hacim 20 gün ort. x1.5 ve +%7 -> %50 sat; x1.5 ve -%7 -> geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 1.7036862331290374,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "K": 50,
+        "kat": 1.5,
+        "r": 0.07,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "K": 50,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 50,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "K": 50,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.15,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.8893952461090601,
+        "birikimli": 0.8893952461090601,
+        "islem": 23,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.9476856340810976,
+        "birikimli": 0.8428670977575785,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.9956897613965983,
+        "birikimli": 1.6821012372128652,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.845877728954314,
+        "birikimli": 1.4228519744048602,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.5018838720072024,
+        "birikimli": 0.7141064582074041,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 0.9887948008807325,
+        "birikimli": 0.7061047531508353,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.091578937720522,
+        "birikimli": 0.7707690763638003,
+        "islem": 4,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.7707690763638003,
+      "en_iyi_yil_haric": 0.3862168816381612,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.6987107951057654,
+      "taban_max_dusus": 0.8078537388429057,
+      "islem_sayisi": 63,
+      "onde_gun_orani": 0.44846796657381616,
+      "coin_oran": 0.6041420836707572
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 3,
+      "alim": 1,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 3 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH/BOS -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.9947204142537007,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "k": 10,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.8803393857379429,
+        "birikimli": 0.8803393857379429,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.8435920395627499,
+        "birikimli": 0.7426472979220896,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.4860128996693516,
+        "birikimli": 1.1035834646168132,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0288141019921377,
+        "birikimli": 1.1353822311231188,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.019075939676434,
+        "birikimli": 1.1570407140737184,
+        "islem": 10,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 0.9563825383876815,
+        "birikimli": 1.1065735351437185,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.1619071815165365,
+        "birikimli": 1.2857357373596279,
+        "islem": 12,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.2857357373596279,
+      "en_iyi_yil_haric": 0.8652251522484852,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.6567672982895978,
+      "taban_max_dusus": 0.8078537388429057,
+      "islem_sayisi": 75,
+      "onde_gun_orani": 0.6350974930362117,
+      "coin_oran": 0.5285738060801588
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 1.0141980846519265,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "en_az": 0.02,
+        "yas": 90,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "en_az": 0.02,
+        "yas": 90,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.02,
+        "yas": 90,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.0,
+        "yas": 365,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 3,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 1.2285761716275747,
+        "birikimli": 1.2285761716275747,
+        "islem": 21,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.6217948210959654,
+        "birikimli": 0.7639223008399338,
+        "islem": 29,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.1518368911075894,
+        "birikimli": 0.879913888047226,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.74131873268284,
+        "birikimli": 0.6522966483571999,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8882357309042748,
+        "birikimli": 0.5793931902199662,
+        "islem": 45,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.003966669907148,
+        "birikimli": 0.5816914517520181,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0279257155189914,
+        "birikimli": 0.597935601753474,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.597935601753474,
+      "en_iyi_yil_haric": 0.48668988994093054,
+      "en_iyi_yil": 2020,
+      "max_dusus": 0.7644548693614673,
+      "taban_max_dusus": 0.8078537388429057,
+      "islem_sayisi": 114,
+      "onde_gun_orani": 0.11738957421408674,
+      "coin_oran": 0.5979356017534742
+     }
+    }
+   }
+  },
+  "ADA": {
+   "veri_bas": "2018-04-17",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 3,
+      "N": 180,
+      "z": 0.1,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "swing 3 gün, son 180 gün; dirence %10 yakın -> %50 sat; desteğe %10 yakın -> geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 2.431769278632121,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "k": 3,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 3,
+        "N": 90,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": null
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 3,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 4,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.9687966138954509,
+        "birikimli": 0.9687966138954509,
+        "islem": 43,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.1722557904945739,
+        "birikimli": 0.1668808265550274,
+        "islem": 28,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.1875329730291644,
+        "birikimli": 0.198176484100456,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.2587358369567163,
+        "birikimli": 0.24945184257932684,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.1257627088009192,
+        "birikimli": 0.2808235820174835,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0720844166935588,
+        "birikimli": 0.30106658612100956,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.9613129717173883,
+        "birikimli": 0.5904858007098063,
+        "islem": 30,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.5904858007098063,
+      "en_iyi_yil_haric": 0.3010665861210096,
+      "en_iyi_yil": 2026,
+      "max_dusus": 0.9026610128979953,
+      "taban_max_dusus": 0.9399893219838783,
+      "islem_sayisi": 101,
+      "onde_gun_orani": 0.12176681257461201,
+      "coin_oran": 0.27931570578254683
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": {
+      "K": 50,
+      "kat": 3.0,
+      "r": 0.03,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 0
+     },
+     "metin": "hacim 50 gün ort. x3 ve +%3 -> %50 sat; x3 ve -%3 -> geri al (nakit %50); bekleme yok",
+     "egitim_ici_oran": 3.4527693496609015,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.46893021401310364,
+        "birikimli": 0.46893021401310364,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.49575522798441657,
+        "birikimli": 0.23247460515684745,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.498050253213633,
+        "birikimli": 0.34825864112095467,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.7946941375904965,
+        "birikimli": 0.2767591004640553,
+        "islem": 8,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8334374431934746,
+        "birikimli": 0.2306613970712882,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.326691455421646,
+        "birikimli": 0.30601650459009755,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.3976566724509432,
+        "birikimli": 0.4277060095204645,
+        "islem": 6,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.4277060095204645,
+      "en_iyi_yil_haric": 0.2855084524721017,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.8809061177401541,
+      "taban_max_dusus": 0.9399893219838783,
+      "islem_sayisi": 43,
+      "onde_gun_orani": 0.002785515320334262,
+      "coin_oran": 0.4277060095204645
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 5,
+      "alim": 1,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "swing 5 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH/BOS -> geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 3.9381803116026655,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "k": 3,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.9298941243392255,
+        "birikimli": 0.9298941243392255,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.8175685258623374,
+        "birikimli": 0.7602521684440696,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.6547753523807676,
+        "birikimli": 1.258046549935278,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.8491637128394499,
+        "birikimli": 1.0682874792679011,
+        "islem": 15,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.7767764976850989,
+        "birikimli": 0.829820606666563,
+        "islem": 16,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.515526675885728,
+        "birikimli": 1.2576152656028543,
+        "islem": 18,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.621386956089128,
+        "birikimli": 2.0390809874270324,
+        "islem": 12,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 2.0390809874270324,
+      "en_iyi_yil_haric": 1.2322403669436788,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.8306359701862516,
+      "taban_max_dusus": 0.9399893219838783,
+      "islem_sayisi": 90,
+      "onde_gun_orani": 0.5602865101472344,
+      "coin_oran": 0.8174627648414768
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": {
+      "en_az": 0.05,
+      "yas": 30,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "FVG en az %5, en çok 30 gün; düşüş FVG'sine çıkınca %50 sat; yükseliş FVG'sine inince geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 5.3931821622852985,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.8430231099288383,
+        "birikimli": 0.8430231099288383,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 1.1248164207952038,
+        "birikimli": 0.9482462371577975,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.4149632356818018,
+        "birikimli": 1.3417335639518904,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.876871535841715,
+        "birikimli": 1.176527970912872,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9966526781443822,
+        "birikimli": 1.1725897531220897,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 2.2320745502498016,
+        "birikimli": 2.6173077458275142,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 0.9277862572366479,
+        "birikimli": 2.428302157537797,
+        "islem": 10,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 2.428302157537797,
+      "en_iyi_yil_haric": 1.0879126583231886,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.8713551914866381,
+      "taban_max_dusus": 0.9399893219838783,
+      "islem_sayisi": 56,
+      "onde_gun_orani": 0.6892160764027059,
+      "coin_oran": 2.3151169173346053
+     }
+    }
+   }
+  },
+  "BNB": {
+   "veri_bas": "2017-11-06",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 5,
+      "N": 180,
+      "z": 0.1,
+      "s": 0.2,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 5 gün, son 180 gün; dirence %10 yakın -> %20 sat; desteğe %10 yakın -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.659967816175511,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "k": 10,
+        "N": 180,
+        "z": 0.02,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "k": 5,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 10,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 5,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 5,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 3,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 0.5833569081484848,
+        "birikimli": 0.5833569081484848,
+        "islem": 34,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 1.0277897835703453,
+        "birikimli": 0.599568270370197,
+        "islem": 30,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.8069758646772467,
+        "birikimli": 0.48383712341503093,
+        "islem": 26,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0638268802525421,
+        "birikimli": 0.5147189375529766,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0035788251202225,
+        "birikimli": 0.5165610266165453,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.757882672351649,
+        "birikimli": 0.39149265128485866,
+        "islem": 23,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0084702210329526,
+        "birikimli": 0.3948086805740181,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0062254807276723,
+        "birikimli": 0.3972665544060493,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.3972665544060493,
+      "en_iyi_yil_haric": 0.3734315815668638,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.6415198112172464,
+      "taban_max_dusus": 0.7217372669964031,
+      "islem_sayisi": 130,
+      "onde_gun_orani": 0.006254343293954135,
+      "coin_oran": 0.39726655440604924
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": {
+      "K": 20,
+      "kat": 1.5,
+      "r": 0.07,
+      "s": 0.2,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "hacim 20 gün ort. x1.5 ve +%7 -> %20 sat; x1.5 ve -%7 -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.7897597090228552,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.07,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 0.9608074466991692,
+        "birikimli": 0.9608074466991692,
+        "islem": 8,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.7185591574102379,
+        "birikimli": 0.690396989333637,
+        "islem": 15,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.59322665855603,
+        "birikimli": 0.40956189905953655,
+        "islem": 18,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.4003774190145233,
+        "birikimli": 0.5735412351316805,
+        "islem": 20,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.9165826136234956,
+        "birikimli": 0.5256979243178436,
+        "islem": 16,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8463318978262308,
+        "birikimli": 0.4449149219712308,
+        "islem": 16,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 0.7628909099556507,
+        "birikimli": 0.33942154967547955,
+        "islem": 15,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0103692705158658,
+        "birikimli": 0.34294110354297896,
+        "islem": 6,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.34294110354297896,
+      "en_iyi_yil_haric": 0.24489191191351417,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.6414397016081137,
+      "taban_max_dusus": 0.7217372669964031,
+      "islem_sayisi": 114,
+      "onde_gun_orani": 0.011466296038915913,
+      "coin_oran": 0.3429411035429789
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 10,
+      "alim": 0,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 10 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.0428705911939873,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "k": 10,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "k": 10,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 10,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 10,
+        "alim": 1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 10,
+        "alim": 1,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 2,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.4113125407029068,
+        "birikimli": 1.4113125407029068,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.5599631654945446,
+        "birikimli": 0.7902830377941481,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.7807066217925568,
+        "birikimli": 0.6169792006962288,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.005806249971336,
+        "birikimli": 0.6205615361625862,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0566679292789107,
+        "birikimli": 0.6557274734070598,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9837799891055291,
+        "birikimli": 0.6450915666445934,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 0.9540535163638963,
+        "birikimli": 0.6154518775339691,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0363694610234755,
+        "birikimli": 0.6378355306057656,
+        "islem": 3,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.6378355306057656,
+      "en_iyi_yil_haric": 0.4519449180888668,
+      "en_iyi_yil": 2019,
+      "max_dusus": 0.7301984820640739,
+      "taban_max_dusus": 0.7217372669964031,
+      "islem_sayisi": 48,
+      "onde_gun_orani": 0.09034051424600417,
+      "coin_oran": 0.6378355306057656
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 0.8264034069819969,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "en_az": 0.0,
+        "yas": 90,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "en_az": 0.0,
+        "yas": 90,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": null
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 6,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 0.872329199277729,
+        "birikimli": 0.872329199277729,
+        "islem": 46,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.6433491788083452,
+        "birikimli": 0.5612122740058683,
+        "islem": 50,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.9399695578342581,
+        "birikimli": 0.5275224530484545,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.008376915217716,
+        "birikimli": 0.531941463913083,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0102402277483316,
+        "birikimli": 0.5373886656523338,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0052532640450031,
+        "birikimli": 0.5402117102077975,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.003481135918775,
+        "birikimli": 0.5420922605959447,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0034306125553751,
+        "birikimli": 0.5439519691113168,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.5439519691113168,
+      "en_iyi_yil_haric": 0.5384382389164023,
+      "en_iyi_yil": 2023,
+      "max_dusus": 0.7039838252658625,
+      "taban_max_dusus": 0.7217372669964031,
+      "islem_sayisi": 99,
+      "onde_gun_orani": 0.007991660875608061,
+      "coin_oran": 0.5439519691113168
+     }
+    }
+   }
+  },
+  "LTC": {
+   "veri_bas": "2017-12-13",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 3,
+      "N": 90,
+      "z": 0.1,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "swing 3 gün, son 90 gün; dirence %10 yakın -> %50 sat; desteğe %10 yakın -> geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 2.128374513388847,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "k": 3,
+        "N": 180,
+        "z": 0.05,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "k": 3,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.05,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 3,
+        "N": 90,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "N": 90,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 3,
+        "N": 90,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 10,
+        "N": 90,
+        "z": 0.05,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.149260379602711,
+        "birikimli": 1.149260379602711,
+        "islem": 59,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.6505393344234435,
+        "birikimli": 0.7476390824259816,
+        "islem": 32,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.9812660739611699,
+        "birikimli": 0.7336328671520745,
+        "islem": 62,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.5995897978791391,
+        "birikimli": 1.1735116496852802,
+        "islem": 29,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.946774650927021,
+        "birikimli": 1.1110510824895736,
+        "islem": 18,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.7775665710800148,
+        "birikimli": 0.8639161805061565,
+        "islem": 22,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 0.9631940273639741,
+        "birikimli": 0.8321189052066269,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.1434581987671155,
+        "birikimli": 0.9514931845076336,
+        "islem": 18,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.9514931845076336,
+      "en_iyi_yil_haric": 0.5948357421191344,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.6052070839795913,
+      "taban_max_dusus": 0.8701815100472436,
+      "islem_sayisi": 249,
+      "onde_gun_orani": 0.3422515635858235,
+      "coin_oran": 0.9514931845076336
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": {
+      "K": 50,
+      "kat": 3.0,
+      "r": 0.03,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 180
+     },
+     "metin": "hacim 50 gün ort. x3 ve +%3 -> %50 sat; x3 ve -%3 -> geri al (nakit %100); bekleme 180 gün",
+     "egitim_ici_oran": 3.98035864827498,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "K": 50,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 180
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.1883008396128434,
+        "birikimli": 1.1883008396128434,
+        "islem": 37,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.6767394778970958,
+        "birikimli": 0.8041700897842762,
+        "islem": 21,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 1.13526035866286,
+        "birikimli": 0.9129424245544417,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.1362464093146414,
+        "birikimli": 1.0373275518109872,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.204733035359511,
+        "birikimli": 1.249702770155301,
+        "islem": 2,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.2059530910641778,
+        "birikimli": 1.5070829185802508,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.1358721960674507,
+        "birikimli": 1.7118535843834926,
+        "islem": 4,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.1483047440862357,
+        "birikimli": 1.9657295921285918,
+        "islem": 3,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.9657295921285918,
+      "en_iyi_yil_haric": 1.630021604235003,
+      "en_iyi_yil": 2024,
+      "max_dusus": 0.7910416832526233,
+      "taban_max_dusus": 0.8701815100472436,
+      "islem_sayisi": 93,
+      "onde_gun_orani": 0.6952744961779013,
+      "coin_oran": 0.2367072913061034
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 5,
+      "alim": 0,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 0
+     },
+     "metin": "swing 5 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH -> geri al (nakit %50); bekleme yok",
+     "egitim_ici_oran": 1.7628838804090439,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "k": 3,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "k": 3,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 5,
+        "alim": 0,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 180
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.4657257981215701,
+        "birikimli": 1.4657257981215701,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.6238372431711459,
+        "birikimli": 0.9143743411449878,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.8450417278697057,
+        "birikimli": 0.7726844731608842,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.2799590762968358,
+        "birikimli": 0.9890045045359126,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.9603201916572086,
+        "birikimli": 0.9497609953457702,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8627298715967486,
+        "birikimli": 0.8193871815622565,
+        "islem": 14,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 0.9632525547917369,
+        "birikimli": 0.7892767960034444,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.2922063553311265,
+        "birikimli": 1.01990849191104,
+        "islem": 8,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.01990849191104,
+      "en_iyi_yil_haric": 0.6958385348870325,
+      "en_iyi_yil": 2019,
+      "max_dusus": 0.7319026526228014,
+      "taban_max_dusus": 0.8701815100472436,
+      "islem_sayisi": 89,
+      "onde_gun_orani": 0.27414871438498956,
+      "coin_oran": 0.6267117066606902
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": {
+      "en_az": 0.02,
+      "yas": 365,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "FVG en az %2, en çok 365 gün; düşüş FVG'sine çıkınca %50 sat; yükseliş FVG'sine inince geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 2.0810921479984223,
+     "kat_secimleri": [
+      {
+       "yil": 2019,
+       "param": {
+        "en_az": 0.05,
+        "yas": 90,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2020,
+       "param": {
+        "en_az": 0.0,
+        "yas": 365,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.02,
+        "yas": 365,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.02,
+        "yas": 365,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "en_az": 0.02,
+        "yas": 365,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "en_az": 0.0,
+        "yas": 365,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 2,
+     "ileri_yuruyus": {
+      "baslangic": "2019-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2019,
+        "oran": 1.1866350993218662,
+        "birikimli": 1.1866350993218662,
+        "islem": 14,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2020,
+        "oran": 0.5058199631523226,
+        "birikimli": 0.600223722214239,
+        "islem": 40,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 1.0478719693659106,
+        "birikimli": 0.628957613856772,
+        "islem": 4,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.1139557863435876,
+        "birikimli": 0.700630973320607,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.162920672980506,
+        "birikimli": 0.8147782430049872,
+        "islem": 23,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8631896946223473,
+        "birikimli": 0.7033081827644077,
+        "islem": 20,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.3236712439251006,
+        "birikimli": 0.9309488171424655,
+        "islem": 27,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.1229778986225722,
+        "birikimli": 1.0454349463998152,
+        "islem": 36,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.0454349463998152,
+      "en_iyi_yil_haric": 0.7897995451648344,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.8586388099925688,
+      "taban_max_dusus": 0.8701815100472436,
+      "islem_sayisi": 164,
+      "onde_gun_orani": 0.1108408617095205,
+      "coin_oran": 0.9511077272219938
+     }
+    }
+   }
+  },
+  "LINK": {
+   "veri_bas": "2019-01-16",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 3,
+      "N": 365,
+      "z": 0.1,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 3 gün, son 365 gün; dirence %10 yakın -> %50 sat; desteğe %10 yakın -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 2.172358626795694,
+     "kat_secimleri": [
+      {
+       "yil": 2021,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2021-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2021,
+        "oran": 1.2539046312755042,
+        "birikimli": 1.2539046312755042,
+        "islem": 25,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.169064164482926,
+        "birikimli": 1.4658949701033688,
+        "islem": 19,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.8447100130251007,
+        "birikimli": 1.2382561592894463,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.8244860313351781,
+        "birikimli": 1.0209249065488957,
+        "islem": 23,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.2900178690472788,
+        "birikimli": 1.3170113724034986,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 0.8959691545609564,
+        "birikimli": 1.1800015658795275,
+        "islem": 16,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.1800015658795275,
+      "en_iyi_yil_haric": 0.9147172253908374,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.8452537191210491,
+      "taban_max_dusus": 0.8880759791531383,
+      "islem_sayisi": 99,
+      "onde_gun_orani": 0.8528178854215184,
+      "coin_oran": 1.1800015658795273
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": {
+      "K": 20,
+      "kat": 3.0,
+      "r": 0.03,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "hacim 20 gün ort. x3 ve +%3 -> %50 sat; x3 ve -%3 -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 2.578580191165278,
+     "kat_secimleri": [
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 20,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "K": 20,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "K": 20,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "K": 20,
+        "kat": 3.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 2,
+     "ileri_yuruyus": {
+      "baslangic": "2021-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2021,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.7184074338154707,
+        "birikimli": 0.7184074338154707,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0986952667886307,
+        "birikimli": 0.7893108471588242,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.139342829267042,
+        "birikimli": 0.8992956537731005,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0903755217585878,
+        "birikimli": 0.9805699676980748,
+        "islem": 3,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.9805699676980748,
+      "en_iyi_yil_haric": 0.8606452268005158,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.885923001196961,
+      "taban_max_dusus": 0.8880759791531383,
+      "islem_sayisi": 18,
+      "onde_gun_orani": 0.12529110386585934,
+      "coin_oran": 0.120216656630069
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 1.096371763038559,
+     "kat_secimleri": [
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": null
+      },
+      {
+       "yil": 2024,
+       "param": null
+      },
+      {
+       "yil": 2025,
+       "param": null
+      },
+      {
+       "yil": 2026,
+       "param": null
+      }
+     ],
+     "kapali_yil": 6,
+     "ileri_yuruyus": {
+      "baslangic": "2021-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2021,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.0,
+      "en_iyi_yil_haric": 1.0,
+      "en_iyi_yil": 2021,
+      "max_dusus": 0.8880759791531383,
+      "taban_max_dusus": 0.8880759791531383,
+      "islem_sayisi": 0,
+      "onde_gun_orani": 0.0,
+      "coin_oran": 1.0
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": {
+      "en_az": 0.05,
+      "yas": 365,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "FVG en az %5, en çok 365 gün; düşüş FVG'sine çıkınca %50 sat; yükseliş FVG'sine inince geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 2.832688665043137,
+     "kat_secimleri": [
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.2,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "en_az": 0.05,
+        "yas": 365,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "en_az": 0.05,
+        "yas": 365,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 2,
+     "ileri_yuruyus": {
+      "baslangic": "2021-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2021,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0,
+        "birikimli": 1.0,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.9402960780123283,
+        "birikimli": 0.9402960780123283,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0237194774160858,
+        "birikimli": 0.9625994095991758,
+        "islem": 8,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.1889801378459743,
+        "birikimli": 1.1445115787156814,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.3027055391397466,
+        "birikimli": 1.4909615732024943,
+        "islem": 1,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.4909615732024943,
+      "en_iyi_yil_haric": 1.1445115787156814,
+      "en_iyi_yil": 2026,
+      "max_dusus": 0.8874872496454692,
+      "taban_max_dusus": 0.8880759791531383,
+      "islem_sayisi": 27,
+      "onde_gun_orani": 0.2911038658593386,
+      "coin_oran": 1.4909615732024941
+     }
+    }
+   }
+  },
+  "TRX": {
+   "veri_bas": "2018-06-11",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 10,
+      "N": 180,
+      "z": 0.1,
+      "s": 0.2,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "swing 10 gün, son 180 gün; dirence %10 yakın -> %20 sat; desteğe %10 yakın -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.2188900709149706,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "k": 3,
+        "N": 365,
+        "z": 0.05,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 5,
+        "N": 180,
+        "z": 0.02,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 10,
+        "N": 90,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 10,
+        "N": 90,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 10,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 10,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 10,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.7354181801724181,
+        "birikimli": 0.7354181801724181,
+        "islem": 49,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.295362996889081,
+        "birikimli": 0.21721531766243957,
+        "islem": 34,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.5797402932383273,
+        "birikimli": 0.3431437896199187,
+        "islem": 24,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.091503200575193,
+        "birikimli": 0.37454254462764197,
+        "islem": 19,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0370971368088002,
+        "birikimli": 0.3884370006464098,
+        "islem": 16,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.025796310531078,
+        "birikimli": 0.3984572421368451,
+        "islem": 20,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0383554897884553,
+        "birikimli": 0.41374026481876086,
+        "islem": 6,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.41374026481876086,
+      "en_iyi_yil_haric": 0.26190397661544107,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.5761474979384681,
+      "taban_max_dusus": 0.6860517445219763,
+      "islem_sayisi": 168,
+      "onde_gun_orani": 0.010346199761241544,
+      "coin_oran": 0.41374026481876086
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": {
+      "K": 50,
+      "kat": 2.0,
+      "r": 0.15,
+      "s": 0.5,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "hacim 50 gün ort. x2 ve +%15 -> %50 sat; x2 ve -%15 -> geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.3418446390414522,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.07,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "K": 20,
+        "kat": 2.0,
+        "r": 0.03,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.07,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 1.0210221542595677,
+        "birikimli": 1.0210221542595677,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.4908612197513035,
+        "birikimli": 0.501180180032955,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.1049735496562074,
+        "birikimli": 0.5537908425483513,
+        "islem": 8,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 1.0278441749345029,
+        "birikimli": 0.5692106916453934,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.190144851763838,
+        "birikimli": 0.6774431742306984,
+        "islem": 2,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.009519483957858,
+        "birikimli": 0.6838920836601481,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.007319676977405,
+        "birikimli": 0.6888979527999449,
+        "islem": 0,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.6888979527999449,
+      "en_iyi_yil_haric": 0.5788353844315445,
+      "en_iyi_yil": 2024,
+      "max_dusus": 0.6859270064878582,
+      "taban_max_dusus": 0.6860517445219763,
+      "islem_sayisi": 36,
+      "onde_gun_orani": 0.10664544369279745,
+      "coin_oran": 0.6888979527999449
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": null,
+     "metin": "kapalı (düz alım)",
+     "egitim_ici_oran": 0.991469170083069,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "k": 5,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 0
+       }
+      },
+      {
+       "yil": 2021,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2022,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 5,
+        "alim": 1,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.8870534801779691,
+        "birikimli": 0.8870534801779691,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.9990419527505198,
+        "birikimli": 0.8862036410311428,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.2329045145874329,
+        "birikimli": 1.0926044698711168,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.8054337839963437,
+        "birikimli": 0.8800205525796126,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9656520751029568,
+        "birikimli": 0.8497936727317537,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0005902416033923,
+        "birikimli": 0.8502952563116994,
+        "islem": 6,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 0.9456814296104711,
+        "birikimli": 0.8041084335798498,
+        "islem": 11,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.8041084335798498,
+      "en_iyi_yil_haric": 0.652206577286262,
+      "en_iyi_yil": 2022,
+      "max_dusus": 0.6087382799748575,
+      "taban_max_dusus": 0.6860517445219763,
+      "islem_sayisi": 52,
+      "onde_gun_orani": 0.18066056506167927,
+      "coin_oran": 0.6456136241052987
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": {
+      "en_az": 0.02,
+      "yas": 365,
+      "s": 0.2,
+      "b": 1.0,
+      "t": 90
+     },
+     "metin": "FVG en az %2, en çok 365 gün; düşüş FVG'sine çıkınca %20 sat; yükseliş FVG'sine inince geri al (nakit %100); bekleme 90 gün",
+     "egitim_ici_oran": 1.121756313970269,
+     "kat_secimleri": [
+      {
+       "yil": 2020,
+       "param": {
+        "en_az": 0.02,
+        "yas": 365,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2021,
+       "param": null
+      },
+      {
+       "yil": 2022,
+       "param": null
+      },
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.02,
+        "yas": 365,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.02,
+        "yas": 365,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "en_az": 0.02,
+        "yas": 365,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "en_az": 0.02,
+        "yas": 365,
+        "s": 0.2,
+        "b": 1.0,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 2,
+     "ileri_yuruyus": {
+      "baslangic": "2020-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2020,
+        "oran": 0.8926463134568449,
+        "birikimli": 0.8926463134568449,
+        "islem": 31,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2021,
+        "oran": 0.8947854218897348,
+        "birikimli": 0.7987269081847993,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2022,
+        "oran": 1.0245540865471678,
+        "birikimli": 0.8183389178159206,
+        "islem": 0,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2023,
+        "oran": 0.9579761864274632,
+        "birikimli": 0.7839491956944729,
+        "islem": 9,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0054815598707598,
+        "birikimli": 0.7882464601463062,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.0572847722342245,
+        "birikimli": 0.833400979080221,
+        "islem": 13,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 0.9682734555338463,
+        "birikimli": 0.8069600458592964,
+        "islem": 5,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 0.8069600458592964,
+      "en_iyi_yil_haric": 0.7632381237781861,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.6842335007784688,
+      "taban_max_dusus": 0.6860517445219763,
+      "islem_sayisi": 68,
+      "onde_gun_orani": 0.06645443692797454,
+      "coin_oran": 0.14226619191732767
+     }
+    }
+   }
+  },
+  "SHIB": {
+   "veri_bas": "2021-05-10",
+   "veri_son": "2026-11-17",
+   "aileler": {
+    "destek": {
+     "kombinasyon": 324,
+     "secilen": {
+      "k": 3,
+      "N": 365,
+      "z": 0.1,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "swing 3 gün, son 365 gün; dirence %10 yakın -> %50 sat; desteğe %10 yakın -> geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 3.6103220261973052,
+     "kat_secimleri": [
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 10,
+        "N": 365,
+        "z": 0.05,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 3,
+        "N": 90,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 3,
+        "N": 180,
+        "z": 0.1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2023-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2023,
+        "oran": 0.8304676099328288,
+        "birikimli": 0.8304676099328288,
+        "islem": 18,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9925602834072739,
+        "birikimli": 0.8242891662754899,
+        "islem": 54,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.2334284045074349,
+        "birikimli": 1.0167016712119412,
+        "islem": 24,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.4595805686587657,
+        "birikimli": 1.4839580034238427,
+        "islem": 20,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.4839580034238427,
+      "en_iyi_yil_haric": 1.0167016712119412,
+      "en_iyi_yil": 2026,
+      "max_dusus": 0.5977420970950329,
+      "taban_max_dusus": 0.8068899215255249,
+      "islem_sayisi": 116,
+      "onde_gun_orani": 0.21877205363443897,
+      "coin_oran": 0.5535086751490587
+     }
+    },
+    "hacim": {
+     "kombinasyon": 216,
+     "secilen": {
+      "K": 20,
+      "kat": 2.0,
+      "r": 0.07,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "hacim 20 gün ort. x2 ve +%7 -> %50 sat; x2 ve -%7 -> geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 2.962118732932585,
+     "kat_secimleri": [
+      {
+       "yil": 2023,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "K": 20,
+        "kat": 1.5,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "K": 50,
+        "kat": 2.0,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 180
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "K": 20,
+        "kat": 2.0,
+        "r": 0.15,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 180
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2023-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2023,
+        "oran": 1.3151725241986618,
+        "birikimli": 1.3151725241986618,
+        "islem": 5,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.6751423255796875,
+        "birikimli": 0.8879286365259923,
+        "islem": 7,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.5702154636461767,
+        "birikimli": 1.3942392756873785,
+        "islem": 3,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.1321860430562012,
+        "birikimli": 1.578538248614037,
+        "islem": 2,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.578538248614037,
+      "en_iyi_yil_haric": 1.0053004095046512,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.6481280466671817,
+      "taban_max_dusus": 0.8068899215255249,
+      "islem_sayisi": 17,
+      "onde_gun_orani": 0.7833450952717008,
+      "coin_oran": 0.3925194408766693
+     }
+    },
+    "yapi": {
+     "kombinasyon": 72,
+     "secilen": {
+      "k": 5,
+      "alim": 0,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 90
+     },
+     "metin": "swing 5 gün; düşüş CHoCH -> %50 sat; yükseliş CHoCH -> geri al (nakit %50); bekleme 90 gün",
+     "egitim_ici_oran": 2.232299479554887,
+     "kat_secimleri": [
+      {
+       "yil": 2023,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "k": 3,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "k": 3,
+        "alim": 1,
+        "s": 0.5,
+        "b": 1.0,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "k": 5,
+        "alim": 0,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2023-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2023,
+        "oran": 0.9729522021678414,
+        "birikimli": 0.9729522021678414,
+        "islem": 15,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 1.0401095154373199,
+        "birikimli": 1.0119768435404668,
+        "islem": 12,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.11244787378818,
+        "birikimli": 1.125771487919466,
+        "islem": 14,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.278904845604849,
+        "birikimli": 1.4397546109439858,
+        "islem": 9,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.4397546109439858,
+      "en_iyi_yil_haric": 1.125771487919466,
+      "en_iyi_yil": 2026,
+      "max_dusus": 0.6994571599791078,
+      "taban_max_dusus": 0.8068899215255249,
+      "islem_sayisi": 50,
+      "onde_gun_orani": 0.6238532110091743,
+      "coin_oran": 0.5612278825067296
+     }
+    },
+    "fvg": {
+     "kombinasyon": 108,
+     "secilen": {
+      "en_az": 0.05,
+      "yas": 30,
+      "s": 0.5,
+      "b": 0.5,
+      "t": 180
+     },
+     "metin": "FVG en az %5, en çok 30 gün; düşüş FVG'sine çıkınca %50 sat; yükseliş FVG'sine inince geri al (nakit %50); bekleme 180 gün",
+     "egitim_ici_oran": 2.3381390379648184,
+     "kat_secimleri": [
+      {
+       "yil": 2023,
+       "param": {
+        "en_az": 0.02,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2024,
+       "param": {
+        "en_az": 0.0,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2025,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 90
+       }
+      },
+      {
+       "yil": 2026,
+       "param": {
+        "en_az": 0.05,
+        "yas": 30,
+        "s": 0.5,
+        "b": 0.5,
+        "t": 180
+       }
+      }
+     ],
+     "kapali_yil": 0,
+     "ileri_yuruyus": {
+      "baslangic": "2023-01-01",
+      "bitis": "2026-11-17",
+      "yillar": [
+       {
+        "yil": 2023,
+        "oran": 0.962753258884083,
+        "birikimli": 0.962753258884083,
+        "islem": 11,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2024,
+        "oran": 0.9290621407547086,
+        "birikimli": 0.8944576037174183,
+        "islem": 40,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2025,
+        "oran": 1.912178670663269,
+        "birikimli": 1.710362751641026,
+        "islem": 10,
+        "eksik_yil": false
+       },
+       {
+        "yil": 2026,
+        "oran": 1.0257545884990162,
+        "birikimli": 1.7544124404935857,
+        "islem": 4,
+        "eksik_yil": true
+       }
+      ],
+      "zincir_oran": 1.7544124404935857,
+      "en_iyi_yil_haric": 0.9174939912309766,
+      "en_iyi_yil": 2025,
+      "max_dusus": 0.517530600455356,
+      "taban_max_dusus": 0.8068899215255249,
+      "islem_sayisi": 65,
+      "onde_gun_orani": 0.7515878616796048,
+      "coin_oran": 1.754412440493586
+     }
+    }
+   }
+  }
+ }
+}

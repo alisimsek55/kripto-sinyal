@@ -106,8 +106,10 @@ def sec(V: np.ndarray, taban: np.ndarray, komsu: list, gun: int, params: list):
 
 
 def zincir(seri: Seri, kat_listesi: list, secim_kisa: list, secim_uzun: list, m: Maliyet,
-           baslangic_coin: float | None = None, ayrinti: bool = False) -> dict:
-    """Test yıllarını, her yıl o yılın seçimiyle, durumu taşıyarak oynatır."""
+           baslangic_coin: float | None = None, ayrinti: bool = False, sim=None) -> dict:
+    """Test yıllarını, her yıl o yılın seçimiyle, durumu taşıyarak oynatır.
+    sim: simule ile aynı imzalı başka bir motor (ör. teknik kurallar); verilmezse simule."""
+    sim = simule if sim is None else sim
     ilk = kat_listesi[0]["test_bas"]
     if baslangic_coin is None:
         taban_coin, taban_deger = dca(seri, m)
@@ -126,7 +128,7 @@ def zincir(seri: Seri, kat_listesi: list, secim_kisa: list, secim_uzun: list, m:
                     kova.parca = KADEME_PARCA
                 kova.kapali_giris = True
         islem_once = len(d.islemler)
-        d, v = simule(seri, pk, pu, m, kat["test_bas"], kat["test_son"], d)
+        d, v = sim(seri, pk, pu, m, kat["test_bas"], kat["test_son"], d)
         degerler.append(v)
         oran = v[-1] / taban_indeks(kat["test_son"])
         yillar.append({"yil": kat["yil"], "oran": oran / onceki_oran, "birikimli": oran,

@@ -1,4 +1,4 @@
-"""Komut satırı: python -m kripto_sinyal <veri|geritest|tavsiye|islem|takip-baslat|karne|gecmis|coinler>"""
+"""Komut satırı: python -m kripto_sinyal <veri|geritest|tavsiye|islem|takip-baslat|karne|gecmis|coinler|teknik>"""
 
 import argparse
 import json
@@ -170,6 +170,9 @@ def main(argv: list[str] | None = None) -> None:
     k = alt.add_parser("karne", help="İleriye dönük takip karnesini göster")
     k.add_argument("--klasor", type=Path, default=KOK / "takip", help="Takip klasörü")
     alt.add_parser("coinler", help="Aynı kuralları başka coinlerde de dene (sonuc/coinler.json)")
+    tk = alt.add_parser("teknik", help="Destek/direnç, hacim, BOS/CHoCH, FVG kurallarını test et "
+                                       "(sonuc/teknik.json)")
+    tk.add_argument("--guncelle", action="store_true", help="Önce Binance'ten veriyi güncelle")
     g = alt.add_parser("gecmis", help="Gerçek işlem geçmişini karşılaştır")
     g.add_argument("--klasor", type=Path, default=KOK / "gecmis", help="İşlem geçmişi klasörü")
     i = alt.add_parser("islem", help="Gerçek işlemini kaydet (al/sat) ya da listele")
@@ -209,6 +212,9 @@ def main(argv: list[str] | None = None) -> None:
             sys.exit(2)
     elif a.komut == "coinler":
         komut_coinler(ayar)
+    elif a.komut == "teknik":
+        from .teknik import komut_teknik
+        komut_teknik(ayar, a.guncelle)
     elif a.komut == "gecmis":
         try:
             k = kur.kur_al()

@@ -30,6 +30,7 @@ sonuçları bulunur; kendi indirdiğin veriyle yenilemek için `geritest` çalı
 | `python -m kripto_sinyal karne` | Başlangıç seçimi ve sonraki yıllık seçimlerin sonuçlarını düz alımla karşılaştırır. |
 | `python -m kripto_sinyal gecmis` | Gerçek Binance işlemlerini iki varsayımsal sonuçla karşılaştırır. |
 | `python -m kripto_sinyal coinler` | Aynı kuralları 11 coinde (DOGE, BTC, ETH, SOL, XRP, ADA, BNB, LTC, LINK, TRX, SHIB) dener, `sonuc/coinler.json` dosyasına yazar. |
+| `python -m kripto_sinyal teknik` | Destek/direnç, hacim, BOS/CHoCH ve FVG kurallarını aynı yöntemle önce DOGE'da, sonra 11 coinde test eder, `sonuc/teknik.json` dosyasına yazar (~25 saniye). |
 | `python -m kripto_sinyal islem ...` | Kendi gerçek işlemini kaydeder (`durum.json`). Geri alım seviyesi senin gerçek son satışına göre hesaplanır. |
 
 `islem` örnekleri:
@@ -124,6 +125,66 @@ Sonuç `sonuc/coinler.json` dosyasına yazılır (depoda tutulur; kişisel bilgi
 her coin ve kural için düz aylık alıma göre zincir oranı, her kural için kaç coinde düz alımı
 geçtiği ve oranların geometrik ortalaması. `tavsiye` bu dosya varsa son Not satırında kullanır.
 
+## teknik: destek/direnç, hacim, BOS/CHoCH, FVG
+
+`python -m kripto_sinyal teknik` (`--guncelle` ile önce veriyi indirir) dört teknik analiz fikrini
+kısa vade kuralıyla aynı yapıda test eder (`kripto_sinyal/teknik.py`): aylık düz alım hep sürer,
+kural satış işaretinde elindekinin %S'sini satar (iki satış arası en az 7 gün), alış işaretinde
+yalnız kendi satış nakdinin %B'siyle geri alır; satıştan T gün sonra kalan nakit 3 ayda geri sokulur.
+İşaret günün kapanışında yalnız o güne kadarki veriyle hesaplanır, ertesi açılışta uygulanır.
+Komisyon %0,1 + kayma %0,05. Seçim, komşu ortalaması, kural kapatma ve ileri yürüyüş
+`geritest`tekiyle aynıdır. Ortak eksenler: S ∈ {%20, %50}, B ∈ {%50, %100}, T ∈ {yok, 90, 180 gün}.
+
+- **Swing noktası:** j günü tepe = o günün yükseği j-k..j+k aralığının en yükseği (dip: düşüğü en
+  düşüğü). Bu nokta ancak **j+k günü kapanışında** bilinir ve o günden önce hiçbir işarette
+  kullanılmaz (`tests/test_teknik.py` veriyi keserek ve geleceği bozarak doğrular).
+- **Destek/direnç (324 kombinasyon):** son N gün içinde oluşmuş, onaylanmış swing tepeleri direnç, dipleri destek.
+  Kapanış bir direncin %Z altına kadar yaklaşınca sat, bir desteğin %Z üstüne kadar inince geri al
+  (koşulun yeni başladığı gün). k ∈ {3, 5, 10}, N ∈ {90, 180, 365}, Z ∈ {%2, %5, %10}.
+  Yuvarlak fiyatlar (0,10 $ gibi) denenmedi; aile sayısını artırmamak için dışarıda bırakıldı.
+- **Hacim (216):** bugünkü hacim önceki K günün ortalamasının en az M katı ve kapanış dünküne göre
+  en az %R yükseldiyse sat; aynı hacimle en az %R düştüyse geri al. K ∈ {20, 50}, M ∈ {1,5; 2; 3},
+  R ∈ {%3, %7, %15}. `veri/*.csv` içindeki `hacim` sütunu ilk kez burada kullanılır.
+- **BOS/CHoCH (72):** kapanış son onaylı swing tepesini geçerse yükseliş kırılımı, son onaylı swing
+  dibinin altına inerse düşüş kırılımı. Önceki yönün tersine ilk kırılım CHoCH, aynı yöndeki BOS.
+  Düşüş CHoCH'unda sat; yükseliş CHoCH'unda (seçenekle yükseliş BOS'unda da) geri al. k ∈ {3, 5, 10}.
+- **FVG (108):** 3 mumluk boşluk. j günü düşüğü j-2 günü yükseğinin üstündeyse yükseliş FVG'si
+  [yüksek(j-2), düşük(j)]; j günü yükseği j-2 günü düşüğünün altındaysa düşüş FVG'si. Boşluk orta mumun
+  açılışının en az %E'si kadar olmalı ve en çok Y gün yaşar. Kapanış doldurulmamış bir yükseliş FVG'sinin
+  üst kenarına ya da altına inince geri al; doldurulmamış bir düşüş FVG'sinin alt kenarına ya da üstüne
+  çıkınca sat; kullanılan boşluk silinir. Boşluk oluştuğu gün değil, ertesi günden itibaren kullanılır.
+  E ∈ {%0, %2, %5}, Y ∈ {30, 90, 365}.
+- **Fibonacci ve Elliott dalgaları test edilmedi:** hangi dip/tepenin ve hangi dalganın sayılacağı
+  yoruma bağlıdır, tek bir nesnel kurala çevrilemez; geçmişe bakarak çizildiklerinde hep tutmuş görünürler.
+
+**Sonuç** (`sonuc/teknik.json`, 18.11.2026'ya kadarki veri; oran = düz aylık alıma göre):
+
+| Kural | DOGE eğitim içi | DOGE görülmeyen yıllar | en iyi yıl hariç | düz alımı geçen coin | 11 coin geometrik ort. |
+|---|---|---|---|---|---|
+| Destek/direnç | x6.495 | x1.660 | x1.105 | 4/11 | x0.806 |
+| Hacim | x1.315 | x1.000 | x1.000 | 2/11 | x0.764 |
+| BOS/CHoCH | x3.887 | x1.895 | x1.307 | 5/11 | x1.014 |
+| FVG | x3.694 | x1.522 | x0.607 | 6/11 | x1.013 |
+
+**Plasebo testi** (`denetim/teknik_plasebo.py`): her kombinasyonun sat/al işaret sayısı korunup
+günleri rastgele karıştırıldı, seçim ve ileri yürüyüş aynen tekrarlandı (coin başına 20 tekrar,
+çıktı `sonuc/teknik_plasebo.txt`). DOGE'da rastgele işaretlerin şu kadarı gerçek kural kadar ya da
+daha iyi sonuç verdi: destek/direnç 4/20, hacim 14/20, BOS/CHoCH 5/20, FVG 3/20. Yani DOGE'daki
+x1,5-x1,9'luk sonuçlar rastgele zamanlamayla da sık sık elde ediliyor (rastgele %90 dilimi
+x1,7-x2,7). 11 coin ortalamasında "rastgele en az bu kadar iyi" oranı: destek/direnç %48,
+hacim %54, BOS/CHoCH %39, FVG %28 (etki yoksa ~%50 beklenir). Yalnız FVG rastgelenin biraz
+üstünde duruyor, fakat coinler birbirine bağlı hareket ettiği için bu zayıf bir işarettir ve
+DOGE'da en iyi yıl (2025) çıkarılınca FVG x0,607'ye düşüyor.
+
+**Hüküm:** dört teknik kural da rastgele zamanlanmış al-sat işaretlerinden güvenilir biçimde
+ayrışmadı; DOGE'da düz alımı geçmeleri teknik analizin değil, 2025-2026 düşüşünde nakitte
+beklemenin sonucu. Bu kurallar `tavsiye`ye eklenmedi.
+
+**Çoklu deneme uyarısı:** bu depoda bu dördüyle birlikte ~40 kural ailesi denendi. Yüzlerce
+kombinasyondan seçim yapılıp onlarca aile denenince birkaçının şans eseri iyi görünmesi beklenir.
+Görülmeyen yıllar zinciri de tek bir piyasa dönemidir (DOGE için 2021-2026); 2025-2026 düşüşünde
+nakitte bekleyen her kural öne geçer.
+
 ## Ayarlar
 
 `ayarlar.json`: aylık tutar (varsayılan 100 USDT), komisyon (%0.1), kayma (%0.05), coinler,
@@ -184,6 +245,9 @@ Kısa ve uzun kural ayrı ayrı ve birlikte test edilir. Her kural yalnız kendi
   DOGE veya BTC'de düz alımı geçmedi.
 - `sonuc/coinler.json` (18.11.2026) içindeki 11 coinin kısa satışta 4'ü, uzun satışta 3'ü,
   birleşimde 4'ü, alım ayarında 3'ü düz alımı geçti. Her ailenin geometrik ortalama oranı 1'in altında.
+- `sonuc/teknik.json`: destek/direnç, hacim, BOS/CHoCH ve FVG kuralları (ayrıntı yukarıda). DOGE'da
+  üçü görülmeyen yıllarda düz alımı geçti, fakat rastgele zamanlanmış işaretler de benzer sonuç verdi;
+  teknik analizin kendisine ait bir üstünlük gösterilemedi.
 - Korku-Açgözlülük endeksi yalnız ruh hali olarak gösterilir; endeksten al/sat sinyali üretilmez.
 - 30 günlük aralıkta %10 ve %90 dilimleri kullanılması, gelecekte %80 kapsama garantisi vermez.
   Depodaki JSON sonuçları geçmiş yıllar için bir kapsama ölçümü içermiyor; ileri kapsama `karne` ile izlenir.

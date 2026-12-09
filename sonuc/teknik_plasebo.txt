@@ -1,0 +1,55 @@
+DOGE: 2019-07-05 .. 2026-11-18, 20 rastgele tekrar
+Destek/direnç  gerçek x1.660 | rastgele medyan x0.932, %10-%90 x0.465-x2.047, gerçekten iyi ya da eşit: 4/20
+Hacim          gerçek x1.000 | rastgele medyan x1.402, %10-%90 x0.759-x2.816, gerçekten iyi ya da eşit: 14/20
+BOS/CHoCH      gerçek x1.895 | rastgele medyan x1.011, %10-%90 x0.673-x2.737, gerçekten iyi ya da eşit: 5/20
+FVG            gerçek x1.522 | rastgele medyan x1.047, %10-%90 x0.505-x1.734, gerçekten iyi ya da eşit: 3/20
+BTC: 2017-08-17 .. 2026-11-18, 20 rastgele tekrar
+Destek/direnç  gerçek x0.564 | rastgele medyan x0.492, %10-%90 x0.391-x0.631, gerçekten iyi ya da eşit: 4/20
+Hacim          gerçek x0.700 | rastgele medyan x0.660, %10-%90 x0.432-x0.886, gerçekten iyi ya da eşit: 6/20
+BOS/CHoCH      gerçek x0.925 | rastgele medyan x0.569, %10-%90 x0.442-x0.853, gerçekten iyi ya da eşit: 2/20
+FVG            gerçek x0.604 | rastgele medyan x0.561, %10-%90 x0.408-x0.651, gerçekten iyi ya da eşit: 6/20
+ETH: 2017-08-17 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x0.526 | rastgele medyan x0.526, %10-%90 x0.395-x0.797, gerçekten iyi ya da eşit: 10/20
+Hacim          gerçek x0.512 | rastgele medyan x0.566, %10-%90 x0.398-x0.833, gerçekten iyi ya da eşit: 12/20
+BOS/CHoCH      gerçek x0.573 | rastgele medyan x0.651, %10-%90 x0.517-x1.343, gerçekten iyi ya da eşit: 12/20
+FVG            gerçek x0.693 | rastgele medyan x0.612, %10-%90 x0.447-x1.086, gerçekten iyi ya da eşit: 6/20
+SOL: 2020-08-11 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x0.733 | rastgele medyan x0.635, %10-%90 x0.387-x0.860, gerçekten iyi ya da eşit: 7/20
+Hacim          gerçek x0.613 | rastgele medyan x0.664, %10-%90 x0.444-x1.156, gerçekten iyi ya da eşit: 12/20
+BOS/CHoCH      gerçek x0.590 | rastgele medyan x0.758, %10-%90 x0.502-x1.369, gerçekten iyi ya da eşit: 12/20
+FVG            gerçek x1.036 | rastgele medyan x0.695, %10-%90 x0.531-x0.972, gerçekten iyi ya da eşit: 1/20
+XRP: 2018-05-04 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x1.590 | rastgele medyan x0.832, %10-%90 x0.476-x1.636, gerçekten iyi ya da eşit: 3/20
+Hacim          gerçek x0.771 | rastgele medyan x0.710, %10-%90 x0.477-x1.225, gerçekten iyi ya da eşit: 9/20
+BOS/CHoCH      gerçek x1.286 | rastgele medyan x0.919, %10-%90 x0.517-x2.257, gerçekten iyi ya da eşit: 7/20
+FVG            gerçek x0.598 | rastgele medyan x0.924, %10-%90 x0.473-x1.841, gerçekten iyi ya da eşit: 15/20
+ADA: 2018-04-17 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x0.590 | rastgele medyan x0.685, %10-%90 x0.496-x1.569, gerçekten iyi ya da eşit: 15/20
+Hacim          gerçek x0.428 | rastgele medyan x0.820, %10-%90 x0.507-x1.122, gerçekten iyi ya da eşit: 18/20
+BOS/CHoCH      gerçek x2.039 | rastgele medyan x0.919, %10-%90 x0.594-x2.496, gerçekten iyi ya da eşit: 4/20
+FVG            gerçek x2.428 | rastgele medyan x0.956, %10-%90 x0.587-x1.937, gerçekten iyi ya da eşit: 1/20
+BNB: 2017-11-06 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x0.397 | rastgele medyan x0.467, %10-%90 x0.305-x0.831, gerçekten iyi ya da eşit: 13/20
+Hacim          gerçek x0.343 | rastgele medyan x0.512, %10-%90 x0.352-x0.959, gerçekten iyi ya da eşit: 19/20
+BOS/CHoCH      gerçek x0.638 | rastgele medyan x0.617, %10-%90 x0.361-x1.025, gerçekten iyi ya da eşit: 9/20
+FVG            gerçek x0.544 | rastgele medyan x0.550, %10-%90 x0.276-x0.828, gerçekten iyi ya da eşit: 10/20
+LTC: 2017-12-13 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x0.951 | rastgele medyan x1.311, %10-%90 x0.903-x1.907, gerçekten iyi ya da eşit: 16/20
+Hacim          gerçek x1.966 | rastgele medyan x1.106, %10-%90 x0.691-x1.765, gerçekten iyi ya da eşit: 1/20
+BOS/CHoCH      gerçek x1.020 | rastgele medyan x1.248, %10-%90 x0.876-x2.021, gerçekten iyi ya da eşit: 14/20
+FVG            gerçek x1.045 | rastgele medyan x1.040, %10-%90 x0.796-x1.765, gerçekten iyi ya da eşit: 10/20
+LINK: 2019-01-16 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x1.180 | rastgele medyan x1.001, %10-%90 x0.626-x1.732, gerçekten iyi ya da eşit: 7/20
+Hacim          gerçek x0.981 | rastgele medyan x0.994, %10-%90 x0.752-x1.325, gerçekten iyi ya da eşit: 10/20
+BOS/CHoCH      gerçek x1.000 | rastgele medyan x0.939, %10-%90 x0.634-x1.723, gerçekten iyi ya da eşit: 8/20
+FVG            gerçek x1.491 | rastgele medyan x1.063, %10-%90 x0.875-x1.521, gerçekten iyi ya da eşit: 3/20
+TRX: 2018-06-11 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x0.414 | rastgele medyan x0.677, %10-%90 x0.497-x0.823, gerçekten iyi ya da eşit: 19/20
+Hacim          gerçek x0.689 | rastgele medyan x0.575, %10-%90 x0.366-x0.826, gerçekten iyi ya da eşit: 8/20
+BOS/CHoCH      gerçek x0.804 | rastgele medyan x0.693, %10-%90 x0.526-x0.862, gerçekten iyi ya da eşit: 5/20
+FVG            gerçek x0.807 | rastgele medyan x0.678, %10-%90 x0.495-x1.016, gerçekten iyi ya da eşit: 5/20
+SHIB: 2021-05-10 .. 2026-11-17, 20 rastgele tekrar
+Destek/direnç  gerçek x1.484 | rastgele medyan x1.332, %10-%90 x1.028-x2.503, gerçekten iyi ya da eşit: 8/20
+Hacim          gerçek x1.579 | rastgele medyan x1.580, %10-%90 x1.094-x2.269, gerçekten iyi ya da eşit: 10/20
+BOS/CHoCH      gerçek x1.440 | rastgele medyan x1.238, %10-%90 x0.909-x1.798, gerçekten iyi ya da eşit: 7/20
+FVG            gerçek x1.754 | rastgele medyan x1.351, %10-%90 x1.097-x1.624, gerçekten iyi ya da eşit: 2/20
